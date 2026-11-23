@@ -54,7 +54,7 @@ title: Chi Zhang | Home
 
 *   **Toward Better Generalization Using Synthetic Data: A Domain Adaptation Framework for T2 Mapping via Multiple Overlapping-Echo Acquisition**  
     **Chi Zhang**, Qizhi Yang, Linyu Fan, Shaocong Yu, Liyan Sun, Congbo Cai, Xinghao Ding.  
-    *IEEE Transactions on Medical Imaging (TMI)*, 2023. [<font color="#2e64fe">Paper</font>](https://ieeexplore.ieee.org/abstract/document/10100720)
+    *IEEE Transactions on Medical Imaging (TMI)*, 2023. [<font color="#2e64fe">Paper</font>](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10330700)
 
 ---
 

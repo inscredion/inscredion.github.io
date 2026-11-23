@@ -46,7 +46,7 @@ title: Chi Zhang | Home
 
 *   **Exploring Siamese Networks in Self-Supervised Fast MRI Reconstruction**  
     Liyan Sun\*, Shaocong Yu\*, **Chi Zhang**, Xinghao Ding.  
-    *Preprint*, 2025.
+    *arXiv [https://arxiv.org/pdf/2501.10851]*, 2025.
 
 *   **Scattering Remover: A Simple and Unified Approach for Unsupervised Image Restoration**  
     **Chi Zhang**, Zhenqi Fu, Xiuna Zeng, Xinghao Ding.  

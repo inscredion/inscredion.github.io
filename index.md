@@ -28,7 +28,7 @@ title: Chi Zhang | Home
 ---
 
 ### 📢 News
-*   **[2026.04]** 🎉 Two papers on Reasoning E-commerce relevance were accepted by **SIGIR 2026**!
+*   **[2026.04]** 🎉 Two papers on Reasoning E-commerce relevance were accepted by **SIGIR 2026 Industry Track**!
 
 ---
 
@@ -38,11 +38,11 @@ title: Chi Zhang | Home
 
 *   **TRACE: Term-level Reasoning And Chain-of-thought Enhanced distillation for E-commerce Multi-modal Relevance Learning**  
     Chenxu Wang\*, **Chi Zhang**\*, et al.  
-    *SIGIR*, 2026.
+    *SIGIR Industry Track*, 2026.
 
 *   **STAR: Staged Training with Aligned Reinforcement Learning and Multi-Faceted Distillation for Interpretable E-commerce Relevance**  
     Chenxu Wang, Jianzhi Shao, **Chi Zhang**, Tao Zhang.  
-    *SIGIR*, 2026.
+    *SIGIR Industry Track*, 2026.
 
 *   **Exploring Siamese Networks in Self-Supervised Fast MRI Reconstruction**  
     Liyan Sun\*, Shaocong Yu\*, **Chi Zhang**, Xinghao Ding.  
@@ -63,12 +63,6 @@ title: Chi Zhang | Home
     *   IEEE Transactions on Medical Imaging (TMI)
     *   IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
     *   IEEE Signal Processing Letters （SPL）
-
-### 💼 Work Experience
-*   **Alibaba Group** /|*Senior Algorithm Engineer* / 2025.08 - Present
-    *   Focus on Multi-modal Learning and Agent-based systems.
-*   **Zhejiang Dahua Technology** / *Algorithm Engineer* / 2023.07 - 2025.07
-    *   Research and development in Multi-modal vision algorithms.
 
 ---
 

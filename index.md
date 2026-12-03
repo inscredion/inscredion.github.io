@@ -36,25 +36,32 @@ title: Chi Zhang | Home
 ### 📚 Selected Publications
 <small>(* denotes equal contribution, <b>Bold</b> denotes me)</small>
 
-*   **TRACE: Term-level Reasoning And Chain-of-thought Enhanced distillation for E-commerce Multi-modal Relevance Learning**  
-    Chenxu Wang\*, **Chi Zhang**\*, et al.  
-    *SIGIR Industry Track*, 2026.
 
-*   **STAR: Staged Training with Aligned Reinforcement Learning and Multi-Faceted Distillation for Interpretable E-commerce Relevance**  
-    Chenxu Wang, Jianzhi Shao, **Chi Zhang**, Tao Zhang.  
-    *SIGIR Industry Track*, 2026.
+### Reasoning-Driven Relevance Modeling for E-commerce Search
 
-*   **Exploring Siamese Networks in Self-Supervised Fast MRI Reconstruction**  
-    Liyan Sun\*, Shaocong Yu\*, **Chi Zhang**, Xinghao Ding.  
-    *[<font color="#2e64fe">arXiv</font>](https://arxiv.org/pdf/2501.10851)*, 2025.
+> **TRACE: Term-level Reasoning And Chain-of-thought Enhanced distillation for E-commerce Multi-modal Relevance Learning**  
+> Chenxu Wang\*, **Chi Zhang**\*, et al.  
+> *SIGIR Industry Track*, 2026.
 
-*   **Scattering Remover: A Simple and Unified Approach for Unsupervised Image Restoration**  
-    **Chi Zhang**, Zhenqi Fu, Xiuna Zeng, Xinghao Ding.  
-    *Under Review*, 2024.
+> **STAR: Staged Training with Aligned Reinforcement Learning and Multi-Faceted Distillation for Interpretable E-commerce Relevance**  
+> Chenxu Wang, Jianzhi Shao, **Chi Zhang**, Tao Zhang.  
+> *SIGIR Industry Track*, 2026.
 
-*   **Toward Better Generalization Using Synthetic Data: A Domain Adaptation Framework for T2 Mapping via Multiple Overlapping-Echo Acquisition**  
-    **Chi Zhang**, Qizhi Yang, Linyu Fan, Shaocong Yu, Liyan Sun, Congbo Cai, Xinghao Ding.  
-    *IEEE Transactions on Medical Imaging (TMI)*, 2023. [<font color="#2e64fe">Paper</font>](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10330700)
+### Physics-Guided Self-Supervised Image Restoration
+
+> **Exploring Siamese Networks in Self-Supervised Fast MRI Reconstruction**  
+> Liyan Sun\*, Shaocong Yu\*, **Chi Zhang**, Xinghao Ding.  
+> *[arXiv](https://arxiv.org/pdf/2501.10851)*, 2025.
+
+> **Scattering Remover: A Simple and Unified Approach for Unsupervised Image Restoration**  
+> **Chi Zhang**, Zhenqi Fu, Xiuna Zeng, Xinghao Ding.  
+> *Under Review*, 2024.
+
+### Synthetic Data and Domain Adaptation for Quantitative MRI
+
+> **Toward Better Generalization Using Synthetic Data: A Domain Adaptation Framework for T2 Mapping via Multiple Overlapping-Echo Acquisition**  
+> **Chi Zhang**, Qizhi Yang, Linyu Fan, Shaocong Yu, Liyan Sun, Congbo Cai, Xinghao Ding.  
+> *IEEE Transactions on Medical Imaging (TMI)*, 2023. [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10330700)
 
 ---
 

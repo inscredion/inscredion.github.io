@@ -9,19 +9,15 @@ title: Chi Zhang | Home
     <td style="vertical-align: top; border: none;">
       <!-- <h1>Chi Zhang (inscredion)</h1> -->
       <!-- <p><b>MLLM / Agent Algorithm Engineer @ Alibaba</b></p> -->
-      <p>I am currently an Algorithm Engineer at <b>Taobao & Tmall Group of Alibaba </b>. My research and work focus on <b>Multi-modal Large Language Models (MLLMs)</b> and <b>Agents</b>. I received my Master's degree from <b>Xiamen University (XMU)</b> in 2023, where I was privileged to be advised by <a href="https://xmu-smartdsp.github.io/teamindex/xhding.html">Prof. Xinghao Ding</a> at the <a href="https://xmu-smartdsp.github.io/">SmartDSP Lab</a>. I also collaborated with Prof. Congbo Cai at the <a href="https://smri.xmu.edu.cn/#/">SmartMRI</a>.</p>
+      <p>I am currently an Algorithm Engineer at <b>Taobao &amp; Tmall Group of Alibaba </b>. My research and work focus on <b>Multi-modal Large Language Models (MLLMs)</b> and <b>Agents</b>. I received m[...]
       <p>
         📧 <b>Email:</b> <a href="mailto:inscredion@stu.xmu.edu.cn">inscredion@stu.xmu.edu.cn</a> / <a href="mailto:yinxi.zc@alibaba-inc.com">yinxi.zc@alibaba-inc.com</a> <br>
-        🔗 <b>Links:</b> 
-        <a href="https://github.com/inscredion"><b>[GitHub]</b></a> 
-        <a href="https://openreview.net/profile?id=%7EChi_Zhang50"><b>[OpenReview]</b></a> 
+        🔗 <b>Links:</b>
+        <a href="https://github.com/inscredion"><b>[GitHub]</b></a>
+        <a href="https://openreview.net/profile?id=%7EChi_Zhang50"><b>[OpenReview]</b></a>
         <a href="https://orcid.org/0009-0001-7624-439X"><b>[ORCID]</b></a>
       </p>
     </td>
-    <!-- <td width="25%" style="vertical-align: top; border: none; text-align: right;">
-      <!-- 替换为你自己的头像图片地址 -->
-      <!-- <img src="https://raw.githubusercontent.com/barryclark/jekyll-now/master/images/jekyll-logo.png" width="150px" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"> -->
-    <!-- </td> -->
   </tr>
 </table>
 
@@ -32,36 +28,34 @@ title: Chi Zhang | Home
 
 ---
 
-
 ### 📚 Selected Publications
 <small>(* denotes equal contribution, <b>Bold</b> denotes me)</small>
 
+#### Reasoning-Driven Relevance Modeling for E-commerce Search
 
-### Reasoning-Driven Relevance Modeling for E-commerce Search
+1. **TRACE: Term-level Reasoning And Chain-of-thought Enhanced distillation for E-commerce Multi-modal Relevance Learning**  
+   Chenxu Wang\*, **Chi Zhang**\*, et al.  
+   *SIGIR Industry Track*, 2026.
 
-> **TRACE: Term-level Reasoning And Chain-of-thought Enhanced distillation for E-commerce Multi-modal Relevance Learning**  
-> Chenxu Wang\*, **Chi Zhang**\*, et al.  
-> *SIGIR Industry Track*, 2026.
+2. **STAR: Staged Training with Aligned Reinforcement Learning and Multi-Faceted Distillation for Interpretable E-commerce Relevance**  
+   Chenxu Wang, Jianzhi Shao, **Chi Zhang**, Tao Zhang.  
+   *SIGIR Industry Track*, 2026.
 
-> **STAR: Staged Training with Aligned Reinforcement Learning and Multi-Faceted Distillation for Interpretable E-commerce Relevance**  
-> Chenxu Wang, Jianzhi Shao, **Chi Zhang**, Tao Zhang.  
-> *SIGIR Industry Track*, 2026.
+#### Physics-Guided Self-Supervised Image Restoration
 
-### Physics-Guided Self-Supervised Image Restoration
+3. **Exploring Siamese Networks in Self-Supervised Fast MRI Reconstruction**  
+   Liyan Sun\*, Shaocong Yu\*, **Chi Zhang**, Xinghao Ding.  
+   *[arXiv](https://arxiv.org/pdf/2501.10851)*, 2025.
 
-> **Exploring Siamese Networks in Self-Supervised Fast MRI Reconstruction**  
-> Liyan Sun\*, Shaocong Yu\*, **Chi Zhang**, Xinghao Ding.  
-> *[arXiv](https://arxiv.org/pdf/2501.10851)*, 2025.
+4. **Scattering Remover: A Simple and Unified Approach for Unsupervised Image Restoration**  
+   **Chi Zhang**, Zhenqi Fu, Xiuna Zeng, Xinghao Ding.  
+   *Under Review*, 2024.
 
-> **Scattering Remover: A Simple and Unified Approach for Unsupervised Image Restoration**  
-> **Chi Zhang**, Zhenqi Fu, Xiuna Zeng, Xinghao Ding.  
-> *Under Review*, 2024.
+#### Synthetic Data and Domain Adaptation for Quantitative MRI
 
-### Synthetic Data and Domain Adaptation for Quantitative MRI
-
-> **Toward Better Generalization Using Synthetic Data: A Domain Adaptation Framework for T2 Mapping via Multiple Overlapping-Echo Acquisition**  
-> **Chi Zhang**, Qizhi Yang, Linyu Fan, Shaocong Yu, Liyan Sun, Congbo Cai, Xinghao Ding.  
-> *IEEE Transactions on Medical Imaging (TMI)*, 2023. [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10330700)
+5. **Toward Better Generalization Using Synthetic Data: A Domain Adaptation Framework for T2 Mapping via Multiple Overlapping-Echo Acquisition**  
+   **Chi Zhang**, Qizhi Yang, Linyu Fan, Shaocong Yu, Liyan Sun, Congbo Cai, Xinghao Ding.  
+   *IEEE Transactions on Medical Imaging (TMI)*, 2023. [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10330700)
 
 ---
 

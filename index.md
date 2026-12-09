@@ -16,6 +16,7 @@ title: Chi Zhang | Home
         <a href="https://github.com/inscredion"><b>[GitHub]</b></a>
         <a href="https://openreview.net/profile?id=%7EChi_Zhang50"><b>[OpenReview]</b></a>
         <a href="https://orcid.org/0009-0001-7624-439X"><b>[ORCID]</b></a>
+        <a href="https://scholar.google.com/citations?user=2SGVJDMAAAAJ&hl=zh-CN&oi=ao"><b>[scholar]</b></a>
       </p>
     </td>
   </tr>

@@ -11,12 +11,12 @@ title: Chi Zhang | Home
       <!-- <p><b>MLLM / Agent Algorithm Engineer @ Alibaba</b></p> -->
        <p>I am currently an Algorithm Engineer at <b>Taobao & Tmall Group of Alibaba </b>. My research and work focus on <b>Multi-modal Large Language Models (MLLMs)</b> and <b>Agents</b>. I received my Master's degree from <b>Xiamen University (XMU)</b> in 2023, where I was privileged to be advised by <a href="https://xmu-smartdsp.github.io/teamindex/xhding.html">Prof. Xinghao Ding</a> at the <a href="https://xmu-smartdsp.github.io/">SmartDSP Lab</a>. I also collaborated with Prof. Congbo Cai at the <a href="https://smri.xmu.edu.cn/#/">SmartMRI</a>.</p>
       <p>
-        📧 <b>Email:</b> <a href="mailto:inscredion@stu.xmu.edu.cn">inscredion@stu.xmu.edu.cn</a> / <br>
+        📧 <b>Email:</b> <a href="mailto:inscredion@stu.xmu.edu.cn">inscredion@stu.xmu.edu.cn</a><br>
         🔗 <b>Links:</b>
         <a href="https://github.com/inscredion"><b>[GitHub]</b></a>
         <a href="https://openreview.net/profile?id=%7EChi_Zhang50"><b>[OpenReview]</b></a>
         <a href="https://orcid.org/0009-0001-7624-439X"><b>[ORCID]</b></a>
-        <a href="https://scholar.google.com/citations?user=2SGVJDMAAAAJ&hl=zh-CN&oi=ao"><b>[scholar]</b></a>
+        <a href="https://scholar.google.com/citations?user=2SGVJDMAAAAJ&hl=zh-CN&oi=ao"><b>[Scholar]</b></a>
       </p>
     </td>
   </tr>
